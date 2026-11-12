@@ -26,7 +26,7 @@ RUN go build \
     ./
 
 # ---- Runtime stage -------------------------------------------------------
-FROM gcr.io/distroless/static-debian12:nonroot AS runtime
+FROM gcr.io/distroless/static-debian13:nonroot AS runtime
 
 COPY --from=build /out/server /app/server
 
